@@ -123,4 +123,4 @@ Estos registros se conservaron porque representan niveles de consumo posibles y 
 1. Descarga o clona este repositorio:
 
    ```bash
-   git clone URL_DEL_REPOSITORIO
+  S7 Version-Estudiante-Project-ConnectaTel.ipynb
